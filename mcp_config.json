@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dev-core-codex": {
+      "command": "node",
+      "args": [
+        "servers/codex-mcp-server.mjs"
+      ]
+    }
+  }
+}

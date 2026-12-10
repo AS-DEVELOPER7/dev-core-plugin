@@ -1,0 +1,11 @@
+{
+  "name": "dev-core",
+  "displayName": "Dev Core — Full-Stack Engineering System",
+  "version": "1.3.0",
+  "description": "Token-efficient, full-stack industry-standard engineering suite: central skill manager, Codex-led system design & cross-model review (dev-core-codex MCP), 5 specialist subagents (researcher, frontend-engineer, backend-engineer, code-reviewer, qa-verifier), 0-to-1 architecture, OWASP security, modern UI/UX + Apple HIG, debugging & verification, and technical docs.",
+  "suggestedPrompts": [
+    "Audit and optimize this module using /code-optimization",
+    "Design a full-stack architecture and vertical-slice plan for a new app",
+    "Run an independent code and OWASP security review on my recent changes"
+  ]
+}
